@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vision Board 2026 - Cecilia Li</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,700;9..144,900&family=Space+Grotesk:wght@400;600;700&family=Work+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <!-- Google Analytics - REEMPLAZAR CON TU ID -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-XXXXXXXXXX'); // CAMBIAR por tu ID de GA
+    </script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #6b2d5c;
+            --secondary: #d97d54;
+            --accent: #f4b860;
+            --dark: #1a0a14;
+            --light: #fff8f3;
+            --teal: #4a8a8f;
+            --text: #2a1820;
+        }
+
+        body {
+            font-family: 'Work Sans', sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            background: white;
+        }
+
+        /* Hero */
+        .hero {
+            min-height: 100vh;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 80px 40px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+            animation: pulse 8s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 0.5; }
+            50% { transform: scale(1.2); opacity: 0.3; }
+        }
+
+        .hero-content {
+            max-width: 900px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .badge {
+            background: var(--accent);
+            color: var(--dark);
+            padding: 12px 30px;
+            border-radius: 8px;
+            display: inline-block;
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 12px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-weight: 700;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 15px rgba(244, 184, 96, 0.4);
+        }
+
+        h1 {
+            font-family: 'Fraunces', serif;
+            font-size: 82px;
+            font-weight: 900;
+            line-height: 1.1;
+            margin-bottom: 30px;
+            color: white;
+            text-transform: uppercase;
+            letter-spacing: -2px;
+        }
+
+        .hero-subtitle {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 22px;
+            color: white;
+            margin-bottom: 20px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .hero-meta {
+            font-size: 18px;
+            color: rgba(255,255,255,0.9);
+            margin-bottom: 50px;
+            font-weight: 500;
+        }
+
+        .hero-meta strong {
+            color: var(--accent);
+            font-weight: 700;
+        }
+
+        .cta-primary {
+            display: inline-block;
+            background: var(--accent);
+            color: var(--dark);
+            padding: 24px 70px;
+            text-decoration: none;
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 16px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            transition: all 0.4s ease;
+            border-radius: 8px;
+            box-shadow: 0 10px 30px rgba(244, 184, 96, 0.5);
+            position: relative;
+        }
+
+        .cta-primary:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(244, 184, 96, 0.7);
+            background: white;
+        }
+
+        .cupos-remaining {
+            margin-top: 30px;
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 14px;
+            color: white;
+            font-weight: 600;
+        }
+
+        .cupos-remaining strong {
+            color: var(--accent);
+            font-size: 18px;
+        }
+
+        /* Sections */
+        section {
+            padding: 100px 40px;
+        }
+
+        .section-primary {
+            background: var(--primary);
+            color: white;
+        }
+
+        .section-secondary {
+            background: var(--secondary);
+            color: white;
+        }
+
+        .section-light {
+            background: var(--light);
+        }
+
+        .section-dark {
+            background: var(--dark);
+            color: white;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        h2 {
+            font-family: 'Fraunces', serif;
+            font-size: 64px;
+            font-weight: 900;
+            margin-bottom: 40px;
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: -1px;
+        }
+
+        .section-intro {
+            text-align: center;
+            font-size: 20px;
+            margin-bottom: 60px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            font-weight: 400;
+            line-height: 1.7;
+        }
+
+        /* Cards */
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            margin-top: 60px;
+        }
+
+        .card {
+            background: white;
+            padding: 50px 40px;
+            box-shadow: 10px 10px 0 var(--primary);
+            transition: all 0.3s;
+        }
+
+        .card:hover {
+            transform: translate(-5px, -5px);
+            box-shadow: 15px 15px 0 var(--primary);
+        }
+
+        .card-number {
+            font-family: 'Fraunces', serif;
+            font-size: 72px;
+            font-weight: 900;
+            color: var(--secondary);
+            opacity: 0.2;
+            line-height: 1;
+            margin-bottom: 20px;
+        }
+
+        .card h3 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 24px;
+            margin-bottom: 20px;
+            color: var(--primary);
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .card ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .card li {
+            padding: 10px 0;
+            color: var(--text);
+            font-weight: 400;
+            position: relative;
+            padding-left: 25px;
+        }
+
+        .card li::before {
+            content: '▸';
+            position: absolute;
+            left: 0;
+            color: var(--secondary);
+            font-weight: bold;
+        }
+
+        /* Benefits */
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            margin-top: 60px;
+        }
+
+        .benefit-item {
+            background: rgba(255,255,255,0.1);
+            padding: 35px;
+            border-left: 4px solid var(--accent);
+            backdrop-filter: blur(10px);
+        }
+
+        .benefit-item h4 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 20px;
+            margin-bottom: 15px;
+            color: white;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .benefit-item p {
+            font-size: 16px;
+            line-height: 1.7;
+            color: rgba(255,255,255,0.9);
+        }
+
+
+        /* FAQ */
+        .faq-list {
+            max-width: 900px;
+            margin: 60px auto 0;
+        }
+
+        .faq-item {
+            background: var(--light);
+            padding: 40px;
+            margin-bottom: 30px;
+            border-left: 6px solid var(--accent);
+        }
+
+        .faq-question {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 20px;
+            margin-bottom: 15px;
+            color: var(--primary);
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .faq-answer {
+            font-size: 17px;
+            line-height: 1.8;
+            color: var(--text);
+        }
+
+        /* Pricing */
+        .pricing-box {
+            background: var(--dark);
+            color: white;
+            padding: 80px 60px;
+            text-align: center;
+            margin: 80px auto;
+            max-width: 800px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .pricing-box::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, var(--primary) 0%, transparent 70%);
+            opacity: 0.3;
+            animation: rotate 20s linear infinite;
+        }
+
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        .pricing-box-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .pricing-box h3 {
+            font-family: 'Fraunces', serif;
+            font-size: 48px;
+            margin-bottom: 50px;
+            font-weight: 900;
+            text-transform: uppercase;
+        }
+
+        .pricing-detail {
+            font-size: 16px;
+            padding: 15px 0;
+            opacity: 0.9;
+        }
+
+        .pricing-detail.small {
+            font-size: 14px;
+            opacity: 0.8;
+        }
+
+        .price-large {
+            font-family: 'Fraunces', serif;
+            font-size: 96px;
+            margin: 40px 0;
+            font-weight: 900;
+            color: var(--accent);
+        }
+
+        .pricing-subtext {
+            font-size: 15px;
+            font-style: italic;
+            opacity: 0.85;
+            margin-bottom: 30px;
+        }
+
+        .pricing-box .cta-primary {
+            background: var(--accent);
+            color: var(--dark);
+            margin-top: 40px;
+        }
+
+        /* Form */
+        .form-container {
+            max-width: 700px;
+            margin: 60px auto 0;
+            background: var(--light);
+            padding: 60px 50px;
+            border-left: 6px solid var(--primary);
+        }
+
+        .form-intro {
+            text-align: center;
+            font-size: 17px;
+            margin-bottom: 40px;
+            line-height: 1.7;
+        }
+
+        .form-footer {
+            text-align: center;
+            font-size: 14px;
+            margin-top: 25px;
+            color: var(--text);
+            opacity: 0.8;
+            line-height: 1.6;
+        }
+
+        /* Google Form Container */
+        .google-form-container {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+
+        .google-form-container iframe {
+            width: 100%;
+            min-height: 900px;
+            border: none;
+        }
+
+        /* Payment Section */
+        .payment-section {
+            margin-top: 50px;
+            text-align: center;
+        }
+
+        .payment-box {
+            background: linear-gradient(135deg, var(--light) 0%, #fff 100%);
+            border: 3px solid var(--primary);
+            border-radius: 12px;
+            padding: 50px 40px;
+            box-shadow: 0 8px 30px rgba(127, 102, 51, 0.2);
+            animation: pulse-border 2s infinite;
+        }
+
+        @keyframes pulse-border {
+            0%, 100% {
+                box-shadow: 0 8px 30px rgba(127, 102, 51, 0.2);
+            }
+            50% {
+                box-shadow: 0 8px 40px rgba(127, 102, 51, 0.4);
+            }
+        }
+
+        .payment-box .cta-primary {
+            font-size: 20px;
+            padding: 22px 60px;
+            animation: pulse-button 2s infinite;
+        }
+
+        @keyframes pulse-button {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.05);
+            }
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 18px;
+            margin-bottom: 25px;
+            border: 2px solid var(--primary);
+            background: white;
+            font-family: 'Work Sans', sans-serif;
+            font-size: 16px;
+            transition: border 0.3s;
+        }
+
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: var(--secondary);
+        }
+
+        button[type="submit"] {
+            width: 100%;
+            border: none;
+            cursor: pointer;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: white;
+            padding: 80px 40px;
+            text-align: center;
+        }
+
+        .footer-logo {
+            font-family: 'Fraunces', serif;
+            font-size: 48px;
+            margin-bottom: 30px;
+            font-weight: 900;
+        }
+
+        /* WhatsApp */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #25D366;
+            color: white;
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            box-shadow: 0 6px 25px rgba(37, 211, 102, 0.5);
+            z-index: 999;
+            text-decoration: none;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        /* Urgency Bar */
+        .urgency-bar {
+            background: var(--accent);
+            color: var(--dark);
+            text-align: center;
+            padding: 15px;
+            font-family: 'Space Grotesk', sans-serif;
+            font-weight: 700;
+            font-size: 14px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 998;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 48px;
+            }
+            h2 {
+                font-size: 36px;
+            }
+            section {
+                padding: 60px 20px;
+            }
+            .hero {
+                padding: 80px 20px;
+            }
+            .cta-primary {
+                padding: 20px 50px;
+            }
+            .cards-grid, .benefits-grid {
+                grid-template-columns: 1fr;
+            }
+            .pricing-box {
+                padding: 60px 30px;
+            }
+            .price-large {
+                font-size: 64px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Urgency Bar -->
+    <div class="urgency-bar">
+        ⏰ JUEVES 29 DE ENERO • 20:00HS • 100% ONLINE • EMPIEZA TU 2026 CON INTENCIÓN
+    </div>
+
+    <!-- WhatsApp -->
+    <a href="https://wa.me/5491135988995?text=Hola%20Cecilia!%20Tengo%20una%20consulta%20sobre%20el%20Workshop%20Vision%20Board%202026" class="whatsapp-float">💬</a>
+
+    <!-- Hero -->
+    <section class="hero" style="padding-top: 120px;">
+        <div class="hero-content">
+            <div class="badge">29 ENERO • 20:00HS • 100% ONLINE</div>
+            <h1>DEJÁ DE VIVIR EN PILOTO AUTOMÁTICO.<br/>CREÁ TU 2026 CON INTENCIÓN.</h1>
+            <div class="hero-subtitle">WORKSHOP VISION BOARD + HIPNOSIS DE MANIFESTACIÓN</div>
+            <div class="hero-meta">
+                90 minutos para activar la vida que querés<br/>
+                <strong>29 DE ENERO • 20:00 A 21:30HS • ONLINE • $38.000 (ARS) o $38 (USD)</strong>
+            </div>
+            <a href="#reserva" class="cta-primary">RESERVAR MI LUGAR AHORA</a>
+            <div class="cupos-remaining">
+                🔥 <strong>Queda grabado</strong> • Acceso al kit imprimible + activación en vivo
+            </div>
+        </div>
+    </section>
+
+    <!-- Video -->
+    <section class="section-light">
+        <div class="container">
+            <h2>MIRÁ LO QUE VA A PASAR</h2>
+            <p class="section-intro">
+                Esto no es teoría. Es manifestación real, en vivo, con vos.
+            </p>
+            <div style="background: #000; aspect-ratio: 16/9; margin: 60px 0; display: flex; align-items: center; justify-content: center; color: white; font-size: 20px;">
+                [Tu video aquí]
+            </div>
+        </div>
+    </section>
+
+    <!-- Content -->
+    <section>
+        <div class="container">
+            <h2>QUÉ VAS A LOGRAR EN 90 MINUTOS</h2>
+            <p class="section-intro">
+                No venís a "soñar bonito". Venís a activar tu realidad. A convertir deseos en decisiones. A salir con tu plan de acción y la energía para ejecutarlo. Todo 100% online, desde la comodidad de tu casa.
+            </p>
+
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-number">01</div>
+                    <h3>TU VISION BOARD REAL</h3>
+                    <ul>
+                        <li>Imágenes que representan LO QUE QUERÉS (no lo que "deberías")</li>
+                        <li>Intenciones que se sienten alcanzables (nada de fantasía, pura verdad)</li>
+                        <li>Energías que te mueven a la acción (no solo a soñar)</li>
+                        <li>Claridad brutal sobre tus prioridades</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <div class="card-number">02</div>
+                    <h3>REPROGRAMACIÓN PROFUNDA</h3>
+                    <ul>
+                        <li>Activación de tu campo energético para manifestar</li>
+                        <li>Eliminación de bloqueos subconscientes que te frenan</li>
+                        <li>Anclaje neural de tu nueva identidad</li>
+                        <li>Conexión con tu sabiduría interna y guías</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <div class="card-number">03</div>
+                    <h3>LO QUE TE LLEVAS</h3>
+                    <ul>
+                        <li>Kit imprimible para crear tu Vision Board en casa</li>
+                        <li>Grabación completa del workshop (acceso ilimitado)</li>
+                        <li>Activación final para integrar y accionar con decisión</li>
+                        <li>Hoja de ruta emocional mes a mes para tu 2026</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 60px;">
+                <a href="#reserva" class="cta-primary">SÍ, LO NECESITO</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits -->
+    <section class="section-primary">
+        <div class="container">
+            <h2 style="color: white;">ESTO TE LLEVÁS A CASA</h2>
+
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <h4>🎯 KIT IMPRIMIBLE COMPLETO</h4>
+                    <p>Recibís todo el material para crear tu Vision Board desde tu casa. Descargable, imprimible, y listo para usar.</p>
+                </div>
+                <div class="benefit-item">
+                    <h4>🎧 GRABACIÓN COMPLETA (ACCESO ILIMITADO)</h4>
+                    <p>El workshop completo queda grabado. Podés verlo las veces que quieras, volver a la hipnosis, y repetir la activación cuando lo necesites.</p>
+                </div>
+                <div class="benefit-item">
+                    <h4>⚡ ACTIVACIÓN FINAL EN VIVO</h4>
+                    <p>Terminamos con una activación poderosa para integrar todo lo creado y accionar hacia tu 2026 con decisión y claridad total.</p>
+                </div>
+                <div class="benefit-item">
+                    <h4>💎 100% DESDE TU CASA</h4>
+                    <p>No necesitás salir. Conectate desde donde estés, en pijama si querés, con tu mate y en tu espacio seguro. Sin excusas para faltar.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section>
+        <div class="container">
+            <h2>PREGUNTAS QUE TODOS HACEN</h2>
+
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">¿REALMENTE FUNCIONA O ES SOLO "PENSAR BONITO"?</div>
+                    <div class="faq-answer">Funciona porque no es solo visualización. Es reprogramación. Cuando tu mente consciente y tu subconsciente están alineados, tu sistema nervioso empieza a buscar oportunidades, a tomar decisiones, y a actuar de manera coherente con lo que querés. No es magia. Es neurociencia + energía + acción. Y sí, funciona.</div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">¿TENGO QUE COMPRAR MATERIALES?</div>
+                    <div class="faq-answer">No necesitás comprar nada antes del workshop. Te envío el kit imprimible por email una vez que reserves. Si querés imprimir las plantillas antes del encuentro, perfecto. Si no, podés verlo online y crear tu vision board digital, o imprimir después con la grabación.</div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">¿LA HIPNOSIS DA MIEDO O ES RARA?</div>
+                    <div class="faq-answer">Cero miedo. No perdés el control, no "dormís", no te manipulo. La hipnosis es simplemente llevar tu mente a un estado más receptivo (como cuando estás por dormirte) para poder acceder a tu subconsciente y limpiar bloqueos. Es segura, guiada, y profundamente sanadora. Miles de personas ya la hicieron conmigo y ninguna salió traumada. Salieron más liviana y más clara.</div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">¿QUÉ PASA SI NO SÉ QUÉ QUIERO PARA 2026?</div>
+                    <div class="faq-answer">Justamente por eso venís. En el workshop no necesitás tener nada resuelto. La primera parte está pensada para que te relajes, sueltes las presiones y dejes que tu imaginación se abra sin límites. Ahí es donde aparecen las imágenes, deseos e intuiciones que tu alma ya viene pidiendo. Vas a crear desde lo que sentís, desde lo que te gustaría vivir, no desde lo que "deberías" querer. Y te aseguro algo: cuando te das ese espacio, siempre aparece claridad. Nadie se va sin una visión propia para su 2026.</div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">¿ES GRUPAL O INDIVIDUAL?</div>
+                    <div class="faq-answer">Es grupal online, pero la experiencia es 100% personal. Cada una crea su propio vision board, hace su propia reflexión, y recibe la misma hipnosis y activación (aunque estemos todas conectadas). La energía grupal potencia todo, incluso a través de la pantalla. No estás sola, pero tampoco tenés que compartir nada que no quieras.</div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">¿QUEDA GRABADO SI NO PUEDO ESTAR EN VIVO?</div>
+                    <div class="faq-answer">Sí, queda grabado. Igual te recomiendo ESTAR EN VIVO porque la energía del momento es única. Pero si tenés algún imprevisto, tenés acceso ilimitado a la grabación y podés hacerlo cuando quieras.</div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 60px;">
+                <a href="#reserva" class="cta-primary">LISTO, ESTOY CONVENCIDA</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <div class="pricing-box">
+        <div class="pricing-box-content">
+            <h3>TU INVERSIÓN EN TU FUTURO</h3>
+            <div class="pricing-detail"><strong>WORKSHOP VISION BOARD 2026 + HIPNOSIS + ACTIVACIÓN</strong></div>
+            <div class="pricing-detail">📅 Jueves 29 de enero de 2026</div>
+            <div class="pricing-detail">💻 100% ONLINE (Zoom)</div>
+            <div class="pricing-detail">⏰ 20:00 a 21:30hs (90 minutos intensos)</div>
+            <div class="pricing-detail small">✓ Kit imprimible completo</div>
+            <div class="pricing-detail small">✓ Grabación del workshop (acceso ilimitado)</div>
+            <div class="pricing-detail small">✓ Activación final para integrar y accionar</div>
+            <div class="pricing-detail small">✓ Hoja de ruta 2026 completa</div>
+
+            <div class="price-large">$38.000</div>
+            <div class="pricing-subtext">ARS (Argentina) o $38 USD (resto del mundo)</div>
+
+            <div class="pricing-detail" style="margin-top: 30px;"><strong>✨ SIN CUPOS LIMITADOS</strong></div>
+            <div class="pricing-detail small">Empezá tu 2026 con intención, claridad y acción. Este es el momento.</div>
+
+            <a href="#reserva" class="cta-primary">ASEGURAR MI LUGAR AHORA</a>
+        </div>
+    </div>
+
+    <!-- Final -->
+    <section class="section-secondary">
+        <div class="container" style="text-align: center; max-width: 900px;">
+            <h2 style="color: white;">LA DECISIÓN ES TUYA</h2>
+            <p style="font-size: 20px; line-height: 1.8; color: white; opacity: 0.95; margin-bottom: 40px;">
+                Hay años que se sienten bisagra. Años que te piden cambiar, crecer, soltar, elegir.<br/><br/>
+                2026 es uno de esos años.<br/><br/>
+                Y vos tenés dos opciones:<br/>
+                1. Dejarlo pasar y ver qué pasa.<br/>
+                2. Tomarlo de la mano y crearlo con intención.<br/><br/>
+                Si estás leyendo esto, ya sabés cuál es tu opción.
+            </p>
+            <p style="font-family: 'Fraunces', serif; font-size: 42px; font-weight: 900; color: var(--accent); margin-bottom: 20px;">
+                NOS VEMOS EL 29 DE ENERO.
+            </p>
+            <p style="font-family: 'Space Grotesk', sans-serif; font-size: 18px; color: white; text-transform: uppercase; letter-spacing: 2px;">
+                CONECTATE Y TRANSFORMÁ TU AÑO.
+            </p>
+        </div>
+    </section>
+
+    <!-- Form -->
+    <section id="reserva" class="section-light">
+        <div class="container">
+            <h2>ÚLTIMO PASO • RESERVÁ TU CUPO</h2>
+
+            <div class="form-container">
+                <p class="form-intro">
+                    Completá el formulario ahora y asegurá tu lugar. Te envío el link de Zoom y el kit imprimible por email.
+                </p>
+
+                <!-- ✅ Google Form embebido -->
+                <div class="google-form-container">
+                    <iframe src="https://docs.google.com/forms/d/e/1FAIpQLScvBeJycRhxEmr_LQwc7Tj8CTN2egrqspOsPNh48zeJmTU2jw/viewform?embedded=true" width="100%" height="900" frameborder="0" marginheight="0" marginwidth="0">Cargando formulario...</iframe>
+                </div>
+
+                <!-- 💳 Botón de pago Mercado Pago -->
+                <div class="payment-section">
+                    <div class="payment-box">
+                        <h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 24px; margin-bottom: 15px; color: var(--dark);">
+                            ✅ ¿YA COMPLETASTE EL FORMULARIO?
+                        </h3>
+                        <p style="font-size: 18px; margin-bottom: 30px; line-height: 1.6;">
+                            Ahora completá tu pago para <strong>confirmar tu lugar</strong> en el workshop.<br/>
+                            <span style="color: var(--primary); font-weight: 700;">29 de enero • 20:00hs • 100% Online</span>
+                        </p>
+                        <a href="https://mpago.li/1ZnXrab" target="_blank" class="cta-primary" style="display: inline-block; text-decoration: none;">
+                            💳 IR A PAGAR AHORA - $38.000 ARS / $38 USD
+                        </a>
+                        <p style="font-size: 14px; margin-top: 20px; opacity: 0.8;">
+                            🔒 Pago seguro con Mercado Pago • Aceptamos todas las tarjetas
+                        </p>
+                    </div>
+                </div>
+
+                <div class="form-footer">
+                    🔒 Tus datos están protegidos • Te respondo en menos de 24hs<br/>
+                    💳 Aceptamos Mercado Pago, transferencia y efectivo<br/>
+                    ✅ Al reservar, recibís confirmación inmediata por WhatsApp
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-logo">CECILIA LI</div>
+        <p style="color: rgba(255,255,255,0.6);">© 2025 Todos los derechos reservados</p>
+    </footer>
+
+    <script>
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const offset = 60;
+                    const targetPosition = target.offsetTop - offset;
+                    window.scrollTo({
+                        top: targetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
